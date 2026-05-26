@@ -70,7 +70,7 @@ With a strong foundation in core web technologies and a knack for logical proble
 Let's collaborate, talk about clean code, or discuss frontend architecture! Feel free to reach out through any of the channels below:
 
 <p align="left">
-  <a href="https://linkedin.com/in/SamarEbrahem" target="_blank">
+  <a href="[(https://www.linkedin.com/in/samar-ebrahem-9953b13b6)]" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:your.sam2026ar@gmail.com">
